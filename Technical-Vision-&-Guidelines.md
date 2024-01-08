@@ -15,12 +15,12 @@ Our technical vision describes the goals that we as the development team of onyx
 ## Deliverables
 
 1. 🔮 onyx: the component library  
-  - Uses two release channels:  
+  • Uses two release channels:  
     - alpha: automatically released on each main merge  
     - prod: after a sprint ends, release needs manual approval
-1. 🔮 onyx stylesheets (css files):
-  - Component styles: those will never change the style of global tags
-  - An the future, we may offer a global importable stylesheet with recommended styles, e.g. background color, a tag style etc.  
+1. 🔮 onyx stylesheets (css files):  
+  • Component styles: those will never change the style of global tags. 
+  • An the future, we may offer a global importable stylesheet with recommended styles, e.g. background color, a tag style etc.  
      Alternatively, a layout component (e.g. OnyxSpace) might be provided for this.
 1. 🔮 We provide custom linting rules for principles and best practices where needed.
 
