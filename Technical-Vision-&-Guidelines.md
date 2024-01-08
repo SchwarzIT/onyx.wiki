@@ -51,6 +51,7 @@ Our technical vision describes the goals that we as the development team of onyx
 ## CSS topics
 
 1. 📜 All class names are prefixed with `onyx-`
+1. 📜 All CSS variables are prefixed with `--onyx-`
 1. 📜 Instead of using `scoped`/`module` for `<style>`, we rely on meaningful class structures
   1. we use [BEM](https://getbem.com/naming/) to provide semantic and structured class names
   1. all styles related to a component are bundled inside one component class,  
@@ -66,10 +67,10 @@ __Exception: When the alternative would overcomplicate the interface, e.g. by re
 1. 📜 We prefer pseudo-classes over class names we set ourselves
 1. 📜 We prefer styles that don't rely on `:not()`
 1. 📜 We can use `::before` and `::after` for styling
-1. 📜 
-1. 📜 
-1. 📜 
-1. 📜 
+1. 📜 We use `rem` for **everything**. This includes borders, font-sizes, ...
+1. 📜 We don't infer the device type by the window width.
+1. 📜 We don't use shadow-dom
+
 ## Things the future might hold
 
 The following points might be discussed when their use-case gets more concrete.
