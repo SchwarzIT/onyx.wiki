@@ -24,7 +24,7 @@ Our technical vision describes the goals that we as the development team of onyx
      Alternatively, a layout component (e.g. OnyxSpace) might be provided for this.
 1. 🔮 We provide custom linting rules for principles and best practices where needed.
 
-## Way of working
+## Way of Working
 
 1. 📜 Every PR that affects the usage of our library must include a [changeset](https://github.com/changesets/changesets)
 1. 🔮 Every main merge is an alpha release
@@ -43,12 +43,21 @@ Our technical vision describes the goals that we as the development team of onyx
   • the languages we offer will start with EN/DE, adding further languages in the future via the community is a possibility.
 1. 🔮 We support common navigation patterns, e.g. keyboard shortcuts
 
-## Typescript topics
+## A11y (Accessibility) Topics
+
+1. 📜 We use [semantic HTML](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+1. 📜 We keep the DOM tree as flat as possible
+1. 📜 We follow [A11y best practices](https://www.w3.org/WAI/fundamentals/accessibility-principles/) (level AA)
+1. 📜 We define aria relevant attributes as required
+  • e.g. an image component would have a required `alt` prop
+  • We offer an alternative `inaccessible` or `no-a11y` prop, e.g. for declaring decorative images
+
+## Typescript Topics
 
 1. 📜 We always use types (not interfaces, not enums)
 1. 📜 We use strict undefined/null checks when implementing the onyx ecosystem
 
-## CSS topics
+## CSS Topics
 
 1. 📜 All class names are prefixed with `onyx-`
 1. 📜 All CSS variables are prefixed with `--onyx-`
