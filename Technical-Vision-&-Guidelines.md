@@ -14,7 +14,7 @@ Our technical vision describes the goals that we as the development team of onyx
 
 ## Deliverables
 
-1. 🔮 onyx: the component library
+1. 🔮 onyx: the component library  
   1. Uses two release channels:  
     - alpha: automatically released on each main merge  
     - prod: after a sprint ends, release needs manual approval
