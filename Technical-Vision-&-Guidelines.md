@@ -7,8 +7,8 @@ Our technical vision describes the goals that we as the development team of onyx
 ## Makro Architecture
 
 1. 📜 onyx is dependency free, except for a limited amount of peer- and dev-dependencies.  
-  ・For peer-dependencies, we allow a wide range of versions
-  ・We use third-party dependencies sparingly. The need for each dependency must be well justified and documented in this wiki.
+  • For peer-dependencies, we allow a wide range of versions. 
+  • We use third-party dependencies sparingly. The need for each dependency must be well justified and documented in this wiki.
 1. 📜 We use native features as much as possibles. we accept some drawbacks this decision might bring.
 1. 📜 Frequently needed features are extracted into utils / composables
 
