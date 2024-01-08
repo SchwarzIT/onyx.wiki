@@ -16,8 +16,8 @@ Our technical vision describes the goals that we as the development team of onyx
 
 1. 🔮 onyx: the component library  
   • Uses two release channels:  
-    - alpha: automatically released on each main merge  
-    - prod: after a sprint ends, release needs manual approval
+    • alpha: automatically released on each main merge  
+    • prod: after a sprint ends, release needs manual approval
 1. 🔮 onyx stylesheets (css files):  
   • Component styles: those will never change the style of global tags. 
   • An the future, we may offer a global importable stylesheet with recommended styles, e.g. background color, a tag style etc.  
@@ -40,7 +40,7 @@ Our technical vision describes the goals that we as the development team of onyx
 ## Component Interface
 
 1. 🔮 We provide translations for standard text inside components, e.g. OK / Cancel and allow to override them.
-  - the languages we offer will start with EN/DE, adding further languages in the future via the community is a possibility.
+  • the languages we offer will start with EN/DE, adding further languages in the future via the community is a possibility.
 1. 🔮 We support common navigation patterns, e.g. keyboard shortcuts
 
 ## Typescript topics
@@ -53,14 +53,14 @@ Our technical vision describes the goals that we as the development team of onyx
 1. 📜 All class names are prefixed with `onyx-`
 1. 📜 All CSS variables are prefixed with `--onyx-`
 1. 📜 Instead of using `scoped`/`module` for `<style>`, we rely on meaningful class structures
-  - we use [BEM](https://getbem.com/naming/) to provide semantic and structured class names
-  - all styles related to a component are bundled inside one component class,  
+  • we use [BEM](https://getbem.com/naming/) to provide semantic and structured class names
+  • all styles related to a component are bundled inside one component class,  
   e.g. the component `OnyxInput` has one class `onyx-input` which bundles all styles of that component.
 1. 📜 We don't use CSS `!important`
 1. 📜 We define only as little style as needed.
-  - Instead of copying figma styles, we evaluate what is needed.
+  • Instead of copying figma styles, we evaluate what is needed.
 1. 📜 Component styles are limited to the component internals.
-  - We don't set opinionated margins on the components that define how they are spaced in the page layout.
+  • We don't set opinionated margins on the components that define how they are spaced in the page layout.
 1. 📜 We use flex for 1 dimensional layouts and grid for 2 dimensional layouts
 1. 📜 We avoid to write styles on a parent component that decide on the style of children that will be placed in a slot.  
 __Exception: When the alternative would overcomplicate the interface, e.g. by requiring extra props.__
