@@ -5,7 +5,7 @@ Our technical vision describes the goals that we as the development team of onyx
 - 🔮 vision
 - 📜 rule
 
-## Makro Architecture
+## Global Architecture
 
 1. 📜 onyx is dependency free, except for a limited amount of peer- and dev-dependencies.  
    • For peer-dependencies, we allow a wide range of versions.  
@@ -18,9 +18,9 @@ Our technical vision describes the goals that we as the development team of onyx
 1. 🔮 onyx: the component library. Uses two release channels:  
    • alpha: automatically released on each main merge  
    • prod: after a sprint ends, release needs manual approval
-1. 🔮 onyx stylesheets (css files):  
+1. 🔮 onyx stylesheets (CSS files):  
    • Component styles: those will never change the style of global tags.
-   • An the future, we may offer a global importable stylesheet with recommended styles, e.g. background color, a tag style etc.  
+   • An the future, we may offer a global importable stylesheet with recommended styles, e.g. background color, `a`-tag style etc.  
     Alternatively, a layout component (e.g. OnyxSpace) might be provided for this.
 1. 🔮 We provide custom linting rules for principles and best practices where needed.
 
@@ -50,6 +50,11 @@ Our technical vision describes the goals that we as the development team of onyx
 1. 🔮 We provide translations for standard text inside components, e.g. OK / Cancel and allow to override them.
    • the languages we offer will start with EN/DE, adding further languages in the future via the community is a possibility.
 1. 🔮 We support common navigation patterns, e.g. keyboard shortcuts
+1. 📜 One use case is covered by only one (public) component
+1. 📜 We allow v-model wherever possible by always naming the value prop `modelValue`
+1. 📜 Component variants are named after what they are, not where they are used _(e.g. a link variant "fullWidth" instead of "sideBar")_
+1. 📜 Component variants that differ in regards to their [aria pattern](https://www.w3.org/WAI/ARIA/apg/patterns/) should be separate components
+1. 📜 All (public) components are prefixed with `Onyx`, e.g. `OnyxButton`
 
 ## A11y (Accessibility) Topics
 
@@ -60,10 +65,19 @@ Our technical vision describes the goals that we as the development team of onyx
    • e.g. an image component would have a required `alt` prop  
    • We offer an alternative `inaccessible` or `no-a11y` prop, e.g. for declaring decorative images
 
+## Component implementation
+
+1. 📜 We don't render what can not be seen _(e.g. v-if instead of CSS hidden)_
+1. 📜 We don't clone DOM nodes _(instead, we can place slots in different places depending on the breakpoint)_
+1. 📜 We only use as much JS as necessary
+1. 📜 Prop types are declared explicitly and referenced in the `defineProps`
+   • the prop type can still be declared (and exported) inside the component file to which it belongs
+
 ## Typescript Topics
 
-1. 📜 We always use types (not interfaces, not enums)
+1. 📜 We always use types _(not interfaces, not enums)_
 1. 📜 We use strict undefined/null checks when implementing the onyx ecosystem
+1. 📜 We prefer maps over enums
 
 ## CSS Topics
 
@@ -94,5 +108,5 @@ The following points might be discussed when their use-case gets more concrete.
 
 - Offer package with test-utils
 - Measure the performance of components which contain a lot of content
-- We provide SSR support / compatibility (nice to have)
+- We provide SSR support / compatibility _(nice to have)_
 - We use [progressive enhancement](https://developer.mozilla.org/de/docs/Glossary/Progressive_Enhancement) where possible
