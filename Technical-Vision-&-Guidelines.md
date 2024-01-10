@@ -43,7 +43,7 @@ Our technical vision describes the goals that we as the development team of onyx
 1. 🔮 We offer excellent typing support
 1. 🔮 We only support modern technologies [(ES202x)](https://tc39.es/ecma262/)
 1. 🔮 We only use Web APIs that have a ["Can I Use"](https://caniuse.com/) score of >X%
-1. 📜 Onyx components work in all of the three big browsers: Chrome, Firefox and Safari
+1. 🔮 Onyx components work in all of the three big browsers: Chrome, Firefox and Safari
 
 ## Component Interface
 
