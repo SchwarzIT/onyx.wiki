@@ -69,15 +69,6 @@ Our technical vision describes the goals that we as the development team of onyx
    • This helps us to prevent complex conditions due to big union modelValue types  
    • Alternatively, we can make use of generics
 
-## A11y (Accessibility) Topics
-
-1. 📜 We use [semantic HTML](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
-1. 📜 We keep the DOM tree as flat as possible
-1. 📜 We follow [A11y best practices](https://www.w3.org/WAI/fundamentals/accessibility-principles/) (level AA)
-1. 📜 We define aria relevant attributes as required  
-   • e.g. an image component would have a required `alt` prop  
-   • We offer an alternative `inaccessible` or `no-a11y` prop, e.g. for declaring decorative images
-
 ## Component implementation
 
 1. 📜 We don't render what can not be seen _(e.g. v-if instead of CSS hidden)_
@@ -87,13 +78,22 @@ Our technical vision describes the goals that we as the development team of onyx
    • the prop type can still be declared (and exported) inside the component file to which it belongs
 1. 📜 We always use the notation `props.foo` instead of accessing `foo` directly in the template section
 
-## Typescript Topics
+### A11y (Accessibility) Topics
+
+1. 📜 We use [semantic HTML](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+1. 📜 We keep the DOM tree as flat as possible
+1. 📜 We follow [A11y best practices](https://www.w3.org/WAI/fundamentals/accessibility-principles/) (level AA)
+1. 📜 We define aria relevant attributes as required  
+   • e.g. an image component would have a required `alt` prop  
+   • We offer an alternative `inaccessible` or `no-a11y` prop, e.g. for declaring decorative images
+
+### Typescript Topics
 
 1. 📜 We always use types _(not interfaces, not enums)_
 1. 📜 We use strict undefined/null checks when implementing the onyx ecosystem
 1. 📜 We prefer maps over enums
 
-## CSS Topics
+### CSS Topics
 
 1. 📜 All class names are prefixed with `onyx-`
 1. 📜 All CSS variables are prefixed with `--onyx-`
