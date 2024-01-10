@@ -69,7 +69,7 @@ Our technical vision describes the goals that we as the development team of onyx
    • This helps us to prevent complex conditions due to big union modelValue types  
    • Alternatively, we can make use of generics
 
-## Component implementation
+## Component Implementation
 
 1. 📜 We don't render what can not be seen _(e.g. v-if instead of CSS hidden)_
 1. 📜 We don't clone DOM nodes _(instead, we can place slots in different places depending on the breakpoint)_
