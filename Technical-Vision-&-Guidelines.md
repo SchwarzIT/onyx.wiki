@@ -108,7 +108,7 @@ Our technical vision describes the goals that we as the development team of onyx
    • We don't set opinionated margins on the components that define how they are spaced in the page layout.
 1. 📜 We use flex for 1 dimensional layouts and grid for 2 dimensional layouts
 1. 📜 We avoid to write styles on a parent component that decide on the style of children that will be placed in a slot.  
-   **Exception: When the alternative would overcomplicate the interface, e.g. by requiring extra props.**
+   _Exception: When the alternative would over-complicate the interface, e.g. by requiring extra props._
 1. 📜 We prefer pseudo-classes over class names we set ourselves
 1. 📜 We prefer styles that don't rely on `:not()`
 1. 📜 We can use `::before` and `::after` for styling
