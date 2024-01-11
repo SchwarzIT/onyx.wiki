@@ -1,1 +1,3 @@
-Welcome to the onyx wiki!
+:wave: Welcome to the Onyx Wiki!
+
+In this GitHub Wiki you will find general documentation about how we organise ourselves as well as principles / guidelines / visions that we have defined for Onyx.
