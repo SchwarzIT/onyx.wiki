@@ -48,7 +48,7 @@ Our technical vision describes the goals that we as the development team of onyx
 ## Component Interface
 
 1. 🔮 We provide translations for standard text inside components, e.g. OK / Cancel and allow to override them.  
-   • the languages we offer will start with EN/DE, adding further languages in the future via the community is a possibility.
+   • Translations contributions by our community are most welcome!
 1. 🔮 We support common navigation patterns, e.g. keyboard shortcuts
 1. 🔮 The implemented components reflect the capabilities of Figma  
    • Exception: We can't limit what will be passed into a slot  
@@ -56,18 +56,24 @@ Our technical vision describes the goals that we as the development team of onyx
 1. 🔮 We use a shared domain language between UX and DEV  
    • E.g. for component names, token names, ...
 1. 📜 One use case is covered by only one (public) component
+1. 📜 Component variants that differ in regards to their [aria pattern](https://www.w3.org/WAI/ARIA/apg/patterns/) should be separate components
+1. 📜 Whether we prefer a property vs slot based API for a component feature will be decided on a case-by-case-basis
+1. 📜 We pass on only the relevant native props and may limit their types  
+   • _e.g. we could require `minLength` to have type number instead of also accepting strings._
+1. 📜 All boolean props are false by default
+1. 📜 We prevent complex conditions due to big union modelValue types.  
+   • We either offer specialized components _(e.g. separating a number input from a text input)_  
+   • Alternatively, we can make use of generics
+
+### Naming conventions
+
+1. 📜 All (public) components are prefixed with `Onyx`, e.g. `OnyxButton`
 1. 📜 We allow v-model wherever possible by always naming the value prop `modelValue`
 1. 📜 Component variants are named after what they are, not where they are used _(e.g. a link variant "fullWidth" instead of "sideBar")_
-1. 📜 Component variants that differ in regards to their [aria pattern](https://www.w3.org/WAI/ARIA/apg/patterns/) should be separate components
-1. 📜 All (public) components are prefixed with `Onyx`, e.g. `OnyxButton`
-1. 📜 Whether we prefer a property vs slot based API for a component feature will be decided on a case-by-case-basis
-1. 📜 We pass on only the relevant native props and may limit the types  
-   • _e.g. we could require `minLength` to have type number instead of also accepting strings._
-1. 📜 All boolean props are false by default and prefixed with `is-` or `has-`
 1. 📜 Event names won't get a `onyx` prefix
-1. 📜 We either offer specialized components _(e.g. separating a number input from a text input)_  
-   • This helps us to prevent complex conditions due to big union modelValue types  
-   • Alternatively, we can make use of generics
+1. 📜 Boolean props are prefixed with `is-` or `has-`
+1. 📜 All class names are prefixed with `onyx-`
+1. 📜 All CSS variables are prefixed with `--onyx-`
 
 ## Component Implementation
 
@@ -95,8 +101,6 @@ Our technical vision describes the goals that we as the development team of onyx
 
 ### CSS Topics
 
-1. 📜 All class names are prefixed with `onyx-`
-1. 📜 All CSS variables are prefixed with `--onyx-`
 1. 📜 Instead of using `scoped`/`module` for `<style>`, we rely on meaningful class structures  
    • we use [BEM](https://getbem.com/naming/) to provide semantic and structured class names  
    • all styles related to a component are bundled inside one component class,  
