@@ -1,8 +1,11 @@
 The definitions described in this document are guidelines for working with tickets in the onyx team.
-| Name | Description |
-| ---- | --------------------------------------------------------- |
-| DoR | Describes when a ticket has enough information so the work on it can start. |
-| DoD | Describes when a ticket is considered to be completed. |
+
+**Legend:**
+
+| Name | Description                                                                 |
+| ---- | --------------------------------------------------------------------------- |
+| DoR  | Describes when a ticket has enough information so the work on it can start. |
+| DoD  | Describes when a ticket is considered to be completed.                      |
 
 ## Definition of Ready (DoR)
 
