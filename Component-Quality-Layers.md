@@ -1,4 +1,4 @@
-This document describes which facets are to be considered when creating components in onyx.
+This document describes which facets are to be considered when creating components in Onyx.
 
 **Legend:**
 
