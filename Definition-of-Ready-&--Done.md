@@ -1,4 +1,4 @@
-The definitions described in this document are guidelines for working with tickets in the onyx team.
+The definitions described in this document are guidelines for working with tickets in the Onyx team.
 
 **Legend:**
 
