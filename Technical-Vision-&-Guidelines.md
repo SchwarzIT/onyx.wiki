@@ -62,7 +62,7 @@ Our technical vision describes the goals that we as the development team of Onyx
     - e.g. for component names, variable names, ...
 12. 🔮 All components can be used standalone in a project without affecting styles of the whole application (so they can be used together with other component libraries). Therefore, we provide two CSS files:
     - Component styles: Required. Defines the styles of the components, no side effects on globals
-    - Global styles. Optional. Applies global styles to the whole application (e.g. color / background color on `body`, `<a>` etc.) <br>
+    - Global styles: Optional. Applies global styles to the whole application (e.g. color / background color on `body`, `<a>` etc.) <br>
       Alternatively, a layout component (e.g. OnyxSpace) might be provided for this.
 
 ### Naming conventions
