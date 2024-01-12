@@ -28,7 +28,7 @@ Our technical vision describes the goals that we as the development team of Onyx
 1. 📜 Everything we publish (features, packages, ...) must be documented
 2. 📜 The documentation explains everything the users need to know and do not expect implicit knowledge. E.g. all variants that a component offers are showcased and explained when they are used
 3. 🔮 We provide an overview page which shows previews of all of our components on one page
-4. 🔮 We have a well understandable changelog which includes all relevant information on the usage of the changes.
+4. 🔮 We have a well understandable changelog which includes all relevant information on the usage of the changes
 5. 🔮 Our documentation supports fuzzy/keyword search for finding components
 
 ## Usability
@@ -70,7 +70,7 @@ Our technical vision describes the goals that we as the development team of Onyx
 1. 📜 All (public) components are prefixed with `Onyx`, e.g. `OnyxButton`
 2. 📜 We use [v-model](https://vuejs.org/guide/components/v-model.html) for two-way-data-binding wherever possible
 3. 📜 Component variants are named after what they are, not where they are used (e.g. a link variant "fullWidth" instead of "sideBar")
-4. 📜 Event names won't get a `onyx` prefix
+4. 📜 Event names won't get an `onyx` prefix
 5. 📜 Boolean properties are prefixed with `is-` or `has-`
 6. 📜 All CSS class names are prefixed with `onyx-`
 7. 📜 All CSS variables are prefixed with `--onyx-`
