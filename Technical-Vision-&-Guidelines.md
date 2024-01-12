@@ -83,6 +83,11 @@ Our technical vision describes the goals that we as the development team of Onyx
 4. 📜 Property types are declared and exported as standalone type and referenced in the `defineProps`
    - the property type can still be declared (and exported) inside the component file to which it belongs
 5. 📜 We always use the notation `props.foo` instead of accessing `foo` directly in the `<template>` section
+6. 📜 We structure the component code in the following manner:
+   - 1) types / props / emits
+   - 2) composables
+   - 3) refs
+   - 4) computed / functions
 
 ### A11y (Accessibility)
 
