@@ -1,4 +1,4 @@
-The definitions described in this document are guidelines for working with tickets in the onyx team.
+The definitions described in this document are guidelines for working with tickets in the Onyx team.
 
 **Legend:**
 
@@ -33,5 +33,5 @@ For a **component** ticket to be considered **done**, it must fulfill the follow
 - 🧑‍💻 The onyx version was updated and the documentation is deployed <br>
   🧑‍💻 _=> Docs were approved by a Dev_
 - 🧑‍💻 StoryBook can show the feature <br>
-  🧑‍🎨 _=> SB was approved by a Designer_
+  🧑‍🎨 _=> was approved by a Designer_
 - 🧑‍💻 Our [guidelines](https://github.com/SchwarzIT/onyx/wiki/Technical-Vision-&-Guidelines) were followed
