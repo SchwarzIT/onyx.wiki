@@ -1,6 +1,4 @@
-# Ticket Maturity
-
-## Definition of Ready (DoR)
+# Definition of Ready (DoR)
 
 > Describes when a ticket has enough information so the work on it can start.
 
@@ -16,7 +14,7 @@ For a **component** ticket to be considered **ready**, it must fulfill the follo
 - No open questions and ToDos
 - Ticket was estimated
 
-## Definition of Done (DoD)
+# Definition of Done (DoD)
 
 > Describes when a ticket is considered to be completed.
 
