@@ -12,8 +12,8 @@ Our technical vision describes the goals that we as the development team of Onyx
 1. 📜 Onyx does not have direct dependencies, only a limited amount of peer- and dev-dependencies.
    - peer-dependencies: we allow a wide range of versions (e.g. `>= 3`)
    - We use third-party dependencies sparingly. The need for each dependency must be well justified and documented in this wiki
-2. 📜 We use browser / native features as much as possibles. We accept some drawbacks this decision might bring.
-3. 📜 Frequently needed code is extracted into utils / composables
+2. 📜 We use browser / native features as much as possible. We accept some drawbacks this decision might bring.
+3. 📜 Frequently used code is extracted into utils / composables
 4. 🔮 We provide custom eslint rules for principles and best practices where needed
 
 ## Release process
