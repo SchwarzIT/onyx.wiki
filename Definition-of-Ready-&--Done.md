@@ -1,6 +1,10 @@
-# Definition of Ready (DoR)
+The definitions described in this document are guidelines for working with tickets in the onyx team.
+| Name | Description |
+| ---- | --------------------------------------------------------- |
+| DoR | Describes when a ticket has enough information so the work on it can start. |
+| DoD | Describes when a ticket is considered to be completed. |
 
-> Describes when a ticket has enough information so the work on it can start.
+## Definition of Ready (DoR)
 
 For a **component** ticket to be considered **ready**, it must fulfill the following aspects:
 
@@ -14,9 +18,7 @@ For a **component** ticket to be considered **ready**, it must fulfill the follo
 - No open questions and ToDos
 - Ticket was estimated
 
-# Definition of Done (DoD)
-
-> Describes when a ticket is considered to be completed.
+## Definition of Done (DoD)
 
 For a **component** ticket to be considered **done**, it must fulfill the following aspects:
 
