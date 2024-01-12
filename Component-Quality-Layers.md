@@ -2,10 +2,10 @@ This document describes which facets are to be considered when creating componen
 
 **Legend:**
 
-|     | Name | Description     |
-| --- | ---- | --------------- |
-| 🧑‍🎨  | UX   | UX perspective  |
-| 🧑‍💻  | DEV  | Dev perspective |
+|     | Description     |
+| --- | --------------- |
+| 🧑‍🎨  | UX perspective  |
+| 🧑‍💻  | Dev perspective |
 
 ## 📝 Essential for concept handover
 
