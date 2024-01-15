@@ -88,6 +88,7 @@ Our technical vision describes the goals that we as the development team of Onyx
    2. composables
    3. refs
    4. computed / functions
+   5. watchers
 
 ### A11y (Accessibility)
 
