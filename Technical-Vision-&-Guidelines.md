@@ -71,7 +71,7 @@ Our technical vision describes the goals that we as the development team of Onyx
 2. 📜 We use [v-model](https://vuejs.org/guide/components/v-model.html) for two-way-data-binding wherever possible
 3. 📜 Component variants are named after what they are, not where they are used (e.g. a link variant "fullWidth" instead of "sideBar")
 4. 📜 Event names won't get an `onyx` prefix
-5. 📜 Boolean properties are prefixed with `is-` or `has-`
+5. 📜 Boolean properties are prefixed with `is-` or `has-`. Exceptions are made to align with default html properties, e.g. `required`
 6. 📜 All CSS class names are prefixed with `onyx-`
 7. 📜 All CSS variables are prefixed with `--onyx-`
 
