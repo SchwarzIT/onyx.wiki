@@ -1,14 +1,6 @@
-The described definitions on this page are guidelines for working with tickets in the ONYX team.
+> The described definitions on this page show the focus on guidelines for working with tickets in the ONYX team.
 
-**Legend**
-
-| Description | Focus |
-| :--- | :---: |
-| PO | 🧑‍💼 | 
-| UX/UI | 🧑‍🎨 |
-| DEV | 🧑‍💻 | 
-
-## Definition of Ready (DoR)
+# Definition of Ready (DoR)
 
 A **component** ticket must fulfil the following aspects to be considered **ready**:
 
@@ -23,7 +15,7 @@ A **component** ticket must fulfil the following aspects to be considered **read
 | No open questions and ToDos | 🧑‍🎨 | 🧑‍💻 | 🧑‍💼 | 
 | Ticket was estimated | 🧑‍🎨 | 🧑‍💻 | 🧑‍💼 | 
 
-## Definition of Done (DoD)
+# Definition of Done (DoD)
 
 A **component** ticket must fulfil the following aspects to be considered **done**:
 
