@@ -1,6 +1,6 @@
 The described definitions in this document are guidelines for working with tickets in the ONYX team.
 
-#### Legend
+**Legend**
 
 | Description | Focus |
 | :--- | :---: |
