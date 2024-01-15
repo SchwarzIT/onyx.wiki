@@ -15,7 +15,7 @@ A **component** ticket must fulfil the following aspects to be considered **read
 | Description | UX/UI | DEV | PO |
 | :--- | :---: | :---: | :---: |
 | The design is linked | 🧑‍🎨 | - | 🧑‍💼 |
-| The acceptance criteria are defined <br> _=> AC has specific steps/interactions defined_ | - | - | 🧑‍💼 |
+| The acceptance criterias are defined <br> _=> AC has specific steps/interactions defined_ | - | - | 🧑‍💼 |
 | Dependencies are defined and completed | - | - | 🧑‍💼 | 
 | Implementation details are noted | - | 🧑‍💻 | - | 
 | Comparable implementations are linked | - | 🧑‍💻 | - | 
