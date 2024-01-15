@@ -1,11 +1,4 @@
-This page describes which criteria need to be considered when creating components in ONYX.
-
-**Legend**
-
-| Description | Perspective |
-| :--- | :---: |
-| UX/UI | 🧑‍🎨 |
-| DEV | 🧑‍💻 |
+This page describes from which persepctive a criteria needs to be considered when creating components in ONYX.
 
 ## Essentials: Concept handover
 
