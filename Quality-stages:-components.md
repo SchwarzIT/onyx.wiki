@@ -1,4 +1,4 @@
-This page describes from which persepctive a criteria needs to be considered when creating components in ONYX.
+> This page describes from which persepctive a criteria needs to be considered when creating components in ONYX.
 
 # Essentials: Concept handover
 
