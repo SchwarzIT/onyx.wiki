@@ -1,6 +1,6 @@
 This page describes from which persepctive a criteria needs to be considered when creating components in ONYX.
 
-## Essentials: Concept handover
+# Essentials: Concept handover
 
 | Description | UX/UI | DEV |
 | :--- | :---: | :---: |
@@ -17,7 +17,7 @@ This page describes from which persepctive a criteria needs to be considered whe
 | Market research / internal experience exchange was performed | - | 🧑‍💻 |
 | Component API fits our [technical guidelines](https://github.com/SchwarzIT/onyx/wiki/Technical-Vision-&-Guidelines) | - | 🧑‍💻 |
 
-## Essentials: MVP component release
+# Essentials: MVP component release
 
 | Description | UX/UI | DEV |
 | :--- | :---: | :---: |
@@ -37,7 +37,7 @@ This page describes from which persepctive a criteria needs to be considered whe
 | Verified HTML standards (tag names, prop names, behavior, ...) | - | 🧑‍💻 |
 | Used clean code | - | 🧑‍💻 |
 
-## Final expansion stage of a component
+# Final expansion stage of a component
 
 | Description | UX/UI | DEV |
 | :--- | :---: | :---: |
