@@ -124,6 +124,17 @@ Our technical vision describes the goals that we as the development team of Onyx
 10. 📜 We use `rem` for **everything**. This includes borders, font-sizes, ...
 11. 📜 We don't infer the device type by the window width
 
+### Testing
+
+1. 📜 Each (public) component is covered by at least 1 screenshot test (via Playwright)
+2. 📜 All defined component behavior is covered by a test (either via Playwright or vitest)
+3. 📜 We structure our tests by using the [arrange-act-assert pattern](https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/)<br>
+    ```ts
+    // ARRANGE
+    // ACT
+    // ASSERT
+    ```
+
 ## Things the future might hold
 
 The following points might be discussed when their use-case gets more concrete.
