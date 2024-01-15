@@ -33,5 +33,5 @@ A **component** ticket must fulfil the following aspects to be considered **done
 | The features are covered by component tests <br> _=> Screenshot tests are updated_ | - | 🧑‍💻 | - |
 | Known open points are either fixed or a ticket was created | - | 🧑‍💻 | 🧑‍💼 | 
 | The ONYX version was updated and the documentation is deployed <br> _=> Docs approved by DEV_ | - | 🧑‍💻 | - | 
-| StoryBook can show the feature <br> _=> approved by UX/UI | - | 🧑‍💻 | 🧑‍🎨 | 
+| StoryBook can show the feature <br> _=> approved by UX/UI_ | - | 🧑‍💻 | 🧑‍🎨 | 
 | Our [guidelines](https://github.com/SchwarzIT/onyx/wiki/Technical-Vision-&-Guidelines) were followed | 🧑‍🎨 | 🧑‍💻 | - | 
