@@ -128,8 +128,9 @@ Our technical vision describes the goals that we as the development team of Onyx
 ### Testing
 
 1. 📜 Each (public) component is covered by at least 1 screenshot test (via Playwright)
-2. 📜 All defined component behavior is covered by a test (either via Playwright or vitest)
-3. 📜 We structure our tests by using the [arrange-act-assert pattern](https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/)<br>
+2. 📜 All defined component behavior is covered by a playwright test (`.ct.tsx` file)
+3. 📜 Utils and composables are covered by Vitest tests (`.spec.ts` file)
+4. 📜 We structure our tests by using the [arrange-act-assert pattern](https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/)<br>
     ```ts
     // ARRANGE
     // ACT
