@@ -1,15 +1,15 @@
-Our technical vision describes the goals that we as the development team of Onyx want to achieve as well as the boundaries we want to respect when developing Onyx.
+Our technical vision describes the goals that we as the development team of **onyx** want to achieve as well as the boundaries we want to respect when developing **onyx**.
 
 **Legend:**
 
 |     | Name   | Description                                               |
 | --- | ------ | --------------------------------------------------------- |
 | 📜  | Rule   | Must be followed. Contributions may be rejected otherwise |
-| 🔮  | Vision | Our long-term goal for Onyx                               |
+| 🔮  | Vision | Our long-term goal for **onyx**                           |
 
 ## Global Architecture
 
-1. 📜 Onyx does not have direct dependencies, only a limited amount of peer- and dev-dependencies.
+1. 📜 **onyx** does not have direct dependencies, only a limited amount of peer- and dev-dependencies.
    - peer-dependencies: we allow a wide range of versions (e.g. `>= 3`)
    - We use third-party dependencies sparingly. The need for each dependency must be well justified and documented in this wiki
 2. 📜 We use browser / native features as much as possible. We accept some drawbacks this decision might bring.
@@ -35,7 +35,7 @@ Our technical vision describes the goals that we as the development team of Onyx
 
 1. 📜 The DX _(Developer Experience)_ of our users is our top priority
 2. 📜 We only support modern technologies [(ES202x)](https://tc39.es/ecma262/)
-3. 📜 Onyx components work in all of the three big browsers: Chromium, Firefox and Safari
+3. 📜 **onyx** components work in all of the three big browsers: Chromium, Firefox and Safari
 4. 📜 We offer excellent typing support
 5. 🔮 We only use Web APIs that have a ["Can I Use"](https://caniuse.com/) score of > X%
 
@@ -102,7 +102,7 @@ Our technical vision describes the goals that we as the development team of Onyx
 ### Typescript
 
 1. 📜 We use types instead of interfaces and enums
-2. 📜 We use strict undefined/null checks when implementing the Onyx ecosystem
+2. 📜 We use strict undefined/null checks when implementing the **onyx** ecosystem
 3. 📜 We prefer maps over enums
 
 ### CSS
@@ -131,11 +131,11 @@ Our technical vision describes the goals that we as the development team of Onyx
 2. 📜 All defined component behavior is covered by a playwright test (`.ct.tsx` file)
 3. 📜 Utils and composables are covered by Vitest tests (`.spec.ts` file)
 4. 📜 We structure our tests by using the [arrange-act-assert pattern](https://automationpanda.com/2020/07/07/arrange-act-assert-a-pattern-for-writing-good-tests/)<br>
-    ```ts
-    // ARRANGE
-    // ACT
-    // ASSERT
-    ```
+   ```ts
+   // ARRANGE
+   // ACT
+   // ASSERT
+   ```
 
 ## Things the future might hold
 

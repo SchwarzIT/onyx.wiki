@@ -1,4 +1,4 @@
-> This page describes from which perspectives needs to be considered when creating components in ONYX.
+> This page describes from which perspectives needs to be considered when creating components in **onyx**.
 
 # Essentials: Concept handover
 
