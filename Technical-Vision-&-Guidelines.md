@@ -43,25 +43,27 @@ Our technical vision describes the goals that we as the development team of **on
 
 1. 📜 One use case is covered by only one (public) component
    - e.g. there is only one table component instead of a "basic" and "advanced" table
-2. 📜 Component variants that differ in regards to their [aria pattern](https://www.w3.org/WAI/ARIA/apg/patterns) are separate components
-3. 📜 Whether we prefer a property vs. slot based API for a component feature will be decided on a case-by-case-basis
-4. 📜 When Prop/Attr names of the (wrapped) native element are being used for component properties, 
+1. 📜 Component variants that differ in regards to their [aria pattern](https://www.w3.org/WAI/ARIA/apg/patterns) are separate components
+1. 📜 Whether we prefer a property vs. slot based API for a component feature will be decided on a case-by-case-basis
+1. 📜 When Prop/Attr names of the (wrapped) native element are being used for component properties, 
   - they must mirror the expected behavior of the native attribute
   - they may limit the natives attribute accepted values (e.g. `type` property of the input could be limited to only support type `text` and `password`)
-5. 📜 All boolean properties default to `undefined` (falsy)
-6. 📜 We prevent complex conditions due to big union modelValue types.
+1. 📜 [Fallthrough attributes](https://vuejs.org/guide/components/attrs.html) should be passed to the most sensible native element of the component.
+  - fallthrough attributes must not be part of the documented or recommended API
+1. 📜 All boolean properties default to `undefined` (falsy)
+1. 📜 We prevent complex conditions due to big union modelValue types.
    - We either offer specialized components (e.g. separating a number input from a text input)
    - Alternatively, we can make use of [generic components](https://vuejs.org/api/sfc-script-setup.html#generics)
-7. 📜 Components are shipped as native Vue components, not as Web Components
-8. 🔮 We provide translations for standard texts inside components, e.g. "OK", "Cancel" etc. and allow to override them.
+1. 📜 Components are shipped as native Vue components, not as Web Components
+1. 🔮 We provide translations for standard texts inside components, e.g. "OK", "Cancel" etc. and allow to override them.
    - Community contributions to our translations are most welcome!
-9. 🔮 We support common navigation patterns, e.g. keyboard shortcuts
-10. 🔮 The implemented components reflect the capabilities of Figma
+1. 🔮 We support common navigation patterns, e.g. keyboard shortcuts
+1. 🔮 The implemented components reflect the capabilities of Figma
     - Exception: We can't limit what will be passed into a slot
     - Exception: We use number and other property types that can not be declared in Figma
-11. 🔮 We use a shared domain language between UX and DEV
+1. 🔮 We use a shared domain language between UX and DEV
     - e.g. for component names, variable names, ...
-12. 🔮 All components can be used standalone in a project without affecting styles of the whole application (so they can be used together with other component libraries). Therefore, we provide two CSS files:
+1. 🔮 All components can be used standalone in a project without affecting styles of the whole application (so they can be used together with other component libraries). Therefore, we provide two CSS files:
     - Component styles: Required. Defines the styles of the components, no side effects on globals
     - Global styles: Optional. Applies global styles to the whole application (e.g. color / background color on `body`, `<a>` etc.) <br>
       Alternatively, a layout component (e.g. OnyxSpace) might be provided for this.
