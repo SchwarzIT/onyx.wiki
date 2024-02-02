@@ -46,10 +46,10 @@ Our technical vision describes the goals that we as the development team of **on
 1. 📜 Component variants that differ in regards to their [aria pattern](https://www.w3.org/WAI/ARIA/apg/patterns) are separate components
 1. 📜 Whether we prefer a property vs. slot based API for a component feature will be decided on a case-by-case-basis
 1. 📜 When Prop/Attr names of the (wrapped) native element are being used for component properties, 
-  - they must mirror the expected behavior of the native attribute
-  - they may limit the natives attribute accepted values (e.g. `type` property of the input could be limited to only support type `text` and `password`)
+   - they must mirror the expected behavior of the native attribute
+   - they may limit the natives attribute accepted values (e.g. `type` property of the input could be limited to only support type `text` and `password`)
 1. 📜 [Fallthrough attributes](https://vuejs.org/guide/components/attrs.html) should be passed to the most sensible native element of the component.
-  - fallthrough attributes must not be part of the documented or recommended API
+   - fallthrough attributes must not be part of the documented or recommended API
 1. 📜 All boolean properties default to `undefined` (falsy)
 1. 📜 We prevent complex conditions due to big union modelValue types.
    - We either offer specialized components (e.g. separating a number input from a text input)
