@@ -45,9 +45,10 @@ Our technical vision describes the goals that we as the development team of **on
    - e.g. there is only one table component instead of a "basic" and "advanced" table
 2. 📜 Component variants that differ in regards to their [aria pattern](https://www.w3.org/WAI/ARIA/apg/patterns) are separate components
 3. 📜 Whether we prefer a property vs. slot based API for a component feature will be decided on a case-by-case-basis
-4. 📜 We pass on only the relevant native props and may limit their types
-   - e.g. we require the `minLength` property of the input to have a type `number` instead of also accepting `string`
-5. 📜 All boolean properties default to `false`
+4. 📜 When Prop/Attr names of the (wrapped) native element are being used for component properties, 
+  - they must mirror the expected behavior of the native attribute
+  - they may limit the natives attribute accepted values (e.g. `type` property of the input could be limited to only support type `text` and `password`)
+5. 📜 All boolean properties default to `undefined` (falsy)
 6. 📜 We prevent complex conditions due to big union modelValue types.
    - We either offer specialized components (e.g. separating a number input from a text input)
    - Alternatively, we can make use of [generic components](https://vuejs.org/api/sfc-script-setup.html#generics)
