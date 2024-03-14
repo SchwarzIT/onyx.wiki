@@ -8,9 +8,9 @@ It gives tips and guidelines on what should or must be considered when working w
 Density defines the amount of vertical white-space.
 
 Components that support density, offer three density levels:
-- `default`
-- `compact`
-- `cozy`
+- `compact`: 2rem
+- `default`: 2.5rem
+- `cozy`: 3rem
 
 #### Usage
 
@@ -25,13 +25,13 @@ For convenience, the respective components also allow setting the density level 
 This will set the density class on the component accordingly:
 
 ```html
-<OnyxComponent density="default" />
-<!-- is equivalent to -->
-<OnyxComponent class="onyx-density-default" />
-
 <OnyxComponent density="compact" />
 <!-- is equivalent to -->
 <OnyxComponent class="onyx-density-compact" />
+
+<OnyxComponent density="default" />
+<!-- is equivalent to -->
+<OnyxComponent class="onyx-density-default" />
 
 <OnyxComponent density="cozy" />
 <!-- is equivalent to -->
@@ -42,9 +42,9 @@ This will set the density class on the component accordingly:
 
 All density levels must be implemented.
 They must be implemented only using CSS (*SASS*).
-You should make use of [CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties).
+You should make use of [CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) to avoid redefining selectors.
 
-Make use of the _density_ mixins:
+Make use of the provided `--onyx-density` custom property and the _density_ mixins:
 
 ```scss
 @use "../../styles/density.scss";
@@ -52,20 +52,23 @@ Make use of the _density_ mixins:
 // component root class(es)
 .onyx-component,
 .onyx-component-skeleton {
+  // `--onyx-density` is set by the density classes to the appropriate density height of 2, 2.5 or 3rem.
+  --onyx-component-height: var(--onyx-density);
+
   @include density.compact {
     // define the compact values as required
-    --onyx-component-height: var(--onyx-spacing-sm);
+    --onyx-component-margin: var(--onyx-spacing-sm) 0;
   }
 
   @include density.default {
     // define the default values as required
     // these will be the defaults, even when no density is set
-    --onyx-component-height: var(--onyx-spacing-md);
+    --onyx-component-margin: var(--onyx-spacing-md) 0;
   }
 
   @include density.cozy {
     // define the cozy values as required
-    --onyx-component-height: var(--onyx-spacing-lg);
+    --onyx-component-margin: var(--onyx-spacing-lg) 0;
   }
 }
 
