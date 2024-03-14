@@ -81,7 +81,7 @@ See also: `packages/sit-onyx/src/styles/density.scss`
 
 
 Components which support density must also support setting the density via a prop.
-To achieve this extend your prop type with `DensityProp` and set the density class on your component root(s) accordingly:
+Extend your prop type with the `DensityProp`: 
 
 ```ts
 import type { DensityProp } from "../../styles/density";
@@ -91,6 +91,7 @@ export type ComponentProps = DensityProp & {
 }
 ```
 
+And set the density class on your component root(s) accordingly:
 ```html
 <template>
   <div
