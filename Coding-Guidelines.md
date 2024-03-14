@@ -77,4 +77,27 @@ Make use of the provided `--onyx-density` custom property and the _density_ mixi
 }
 ```
 
-See `packages/sit-onyx/src/styles/density.scss`.
+See also: `packages/sit-onyx/src/styles/density.scss`
+
+
+Components which support density must also support setting the density via a prop.
+To achieve this extend your prop type with `DensityProp` and set the density class on your component root(s) accordingly:
+
+```html
+<template>
+  <div
+    v-if="!props.skeleton"
+    :class="{ 'onyx-component': true, [`onyx-density-${props.density}`]: props.density }"
+  >
+    <!-- your component code... -->
+  </div>
+  <!-- Some components might have multiple potential roots -->
+  <div
+    v-else
+    class="onyx-component-skeleton"
+    :class="{ [`onyx-density-${props.density}`]: props.density }"
+  >
+    <OnyxSkeleton  />
+  </div>
+</template>
+```
