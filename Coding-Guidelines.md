@@ -1,5 +1,3 @@
-# Coding Guidelines 👩‍💻
-
 This document is directed at people that are developing **for** Onyx.
 It gives tips and guidelines on what should or must be considered when working with Onyx.
 
