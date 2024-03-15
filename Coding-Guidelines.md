@@ -49,7 +49,7 @@ You should make use of [CSS custom properties](https://developer.mozilla.org/en-
 Make use of the provided `--onyx-density` custom property and the _density_ mixins:
 
 ```scss
-@use "../../styles/density.scss";
+@use "@/styles/density.scss";
 
 // component root class(es)
 .onyx-component,
@@ -76,10 +76,11 @@ Make use of the provided `--onyx-density` custom property and the _density_ mixi
 
 .onyx-component {
   height: var(--onyx-component-height);
+  margin: var(--onyx-component-margin);
 }
 ```
 
-See also: `packages/sit-onyx/src/styles/density.scss`
+See also: [`packages/sit-onyx/src/styles/density.scss`](https://github.com/SchwarzIT/onyx/blob/main/packages/sit-onyx/src/styles/density.scss)
 
 Components which support density must also support setting the density via a prop.
 Extend your prop type with the `DensityProp`:
