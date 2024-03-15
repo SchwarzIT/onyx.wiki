@@ -1,5 +1,5 @@
-This document is directed at people that are developing **for** Onyx.
-It gives tips and guidelines on what should or must be considered when working with Onyx.
+This document is directed at people that are developing **for** onyx.
+It gives tips and guidelines on what should or must be considered when working with onyx.
 
 ## Components
 
@@ -8,6 +8,7 @@ It gives tips and guidelines on what should or must be considered when working w
 Density defines the amount of vertical white-space.
 
 Components that support density, offer three density levels:
+
 - `compact`: 2rem
 - `default`: 2.5rem
 - `cozy`: 3rem
@@ -15,6 +16,7 @@ Components that support density, offer three density levels:
 #### Usage
 
 The density is set by the user for the whole app, part of the app or a single component using the following CSS classes:
+
 - `onyx-density-compact`
 - `onyx-density-default`
 - `onyx-density-cozy`
@@ -41,7 +43,7 @@ This will set the density class on the component accordingly:
 #### Implementing
 
 All density levels must be implemented.
-They must be implemented only using CSS (*SASS*).
+They must be implemented only using CSS (_SASS_).
 You should make use of [CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) to avoid redefining selectors.
 
 Make use of the provided `--onyx-density` custom property and the _density_ mixins:
@@ -73,25 +75,25 @@ Make use of the provided `--onyx-density` custom property and the _density_ mixi
 }
 
 .onyx-component {
-  height: var(--onyx-component-height)
+  height: var(--onyx-component-height);
 }
 ```
 
 See also: `packages/sit-onyx/src/styles/density.scss`
 
-
 Components which support density must also support setting the density via a prop.
-Extend your prop type with the `DensityProp`: 
+Extend your prop type with the `DensityProp`:
 
 ```ts
 import type { DensityProp } from "../../styles/density";
 
 export type ComponentProps = DensityProp & {
   // ... your props
-}
+};
 ```
 
 And set the density class on your component root(s) accordingly:
+
 ```html
 <template>
   <div
@@ -106,7 +108,7 @@ And set the density class on your component root(s) accordingly:
     class="onyx-component-skeleton"
     :class="{ [`onyx-density-${props.density}`]: props.density }"
   >
-    <OnyxSkeleton  />
+    <OnyxSkeleton />
   </div>
 </template>
 ```
