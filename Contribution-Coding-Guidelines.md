@@ -93,13 +93,20 @@ export type ComponentProps = DensityProp & {
 };
 ```
 
-And set the density class on your component root(s) accordingly:
+And set the density class on your component root(s) using the available composable:
 
 ```html
+<script>
+import { useDensity } from "../../composables/density";
+
+const props = defineProps</** ... */>()
+
+const { densityClass } = useDensity(props);
+</script>
 <template>
   <div
     v-if="!props.skeleton"
-    :class="{ 'onyx-component': true, [`onyx-density-${props.density}`]: props.density }"
+    :class="['onyx-component', densityClass }"
   >
     <!-- your component code... -->
   </div>
