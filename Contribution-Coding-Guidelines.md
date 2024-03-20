@@ -114,7 +114,7 @@ const { densityClass } = useDensity(props);
   <div
     v-else
     class="onyx-component-skeleton"
-    :class="{ [`onyx-density-${props.density}`]: props.density }"
+    :class="densityClass"
   >
     <OnyxSkeleton />
   </div>
