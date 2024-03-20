@@ -106,7 +106,7 @@ const { densityClass } = useDensity(props);
 <template>
   <div
     v-if="!props.skeleton"
-    :class="['onyx-component', densityClass }"
+    :class="['onyx-component', densityClass ]"
   >
     <!-- your component code... -->
   </div>
