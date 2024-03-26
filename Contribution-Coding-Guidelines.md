@@ -120,3 +120,23 @@ const { densityClass } = useDensity(props);
   </div>
 </template>
 ```
+
+### CSS Layers
+
+We make use of [Cascade Layers](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_layers) to simplify how different style sources cascade.
+By putting all our styles into layers they can also be easily overwritten by users.
+
+You must make use of the `layers.component` mixin.
+The mixin will normalize styles for this class and it's children.
+The scoped rules will be applied in the `onyx.component` layer.
+
+```scss
+@use "../../styles/mixins/layers.scss";
+
+.onyx-component {
+  @include layers.component() {
+    /** styles will be normalized for the parent and it's children */
+    /** your component styles, which will be in the "onyx.component" layer */
+  }
+}
+```
