@@ -1,7 +1,7 @@
 This document is directed at people that are developing **for** onyx.
 It gives tips and guidelines on what should or must be considered when working with onyx.
 
-## Components
+# Components
 
 ### Density
 
