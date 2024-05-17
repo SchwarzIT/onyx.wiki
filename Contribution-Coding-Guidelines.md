@@ -1,20 +1,20 @@
 This document is directed at people that are developing **for** onyx.
 It gives tips and guidelines on what should or must be considered when working with onyx.
 
-# Contribution Guide
+## Contribution Guide
 
 When contributing to onyx, please respect the [Schwarz IT Code of Conduct](https://github.com/SchwarzIT/.github/blob/main/CODE_OF_CONDUCT.md) and our [technical vision/guidelines](https://github.com/SchwarzIT/onyx/wiki/Technical-Vision-&-Guidelines).
 
-## 1. Prerequisites / Technical setup
+### 1. Prerequisites / Technical setup
 
 - Use Node.js with version as defined in the [`.node-version`](.node-version) file. We recommend using [fnm](https://github.com/Schniz/fnm) for managing your node versions
 - Use pnpm with version as defined in the `packageManager` field of the [`package.json`](package.json)
 
-## 2. Recommended IDE Setup
+### 2. Recommended IDE Setup
 
 [VSCode](https://code.visualstudio.com) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar).
 
-## 3. Creating a Pull Request
+### 3. Creating a Pull Request
 
 Pull Requests are very welcome!
 Please consider our [Technical Guidelines](https://github.com/SchwarzIT/onyx/wiki/Technical-Vision-&-Guidelines) when contributing to onyx.
@@ -25,9 +25,9 @@ Please consider our [Technical Guidelines](https://github.com/SchwarzIT/onyx/wik
 
 When your PR gets accepted, you can expect an alpha release immediately after it is merged. Production releases are planned to be published every 2 weeks after the release of 1.0.0.
 
-## 4. Scripts
+### 4. Scripts
 
-### 4.1 Monorepo root
+#### 4.1 Monorepo root
 
 The following scripts are available inside the monorepo root:
 
@@ -46,7 +46,7 @@ The following scripts are available inside the monorepo root:
 
 ---
 
-### 4.2 onyx
+#### 4.2 onyx
 
 The following scripts are available inside [`https://github.com/SchwarzIT/onyx/tree/main/packages/sit-onyx`](packages/sit-onyx):
 
@@ -70,18 +70,18 @@ The following scripts are available inside [`https://github.com/SchwarzIT/onyx/t
 - **Run Unit Tests with [Vitest](https://vitest.dev)**
   ```sh
   pnpm run test
-  # Runs unit tests with coverage
+  ## Runs unit tests with coverage
   pnpm run test:coverage
   ```
 - **Run component tests with [Playwright](https://playwright.dev)**
   ```sh
-  # Runs the component tests
+  ## Runs the component tests
   pnpm run test:components
-  # Runs the tests only on Chromium
+  ## Runs the tests only on Chromium
   pnpm run test:components --project=chromium
-  # Runs the tests of a specific file
+  ## Runs the tests of a specific file
   pnpm run test:components tests/example.ct.ts
-  # Runs the tests in debug mode
+  ## Runs the tests in debug mode
   pnpm run test:components --debug
   ```
 
@@ -89,7 +89,7 @@ The following scripts are available inside [`https://github.com/SchwarzIT/onyx/t
 
 ---
 
-### 4.3 Documentation
+#### 4.3 Documentation
 
 The following scripts are available inside [`https://github.com/SchwarzIT/onyx/tree/main/apps/docs`](apps/docs):
 
@@ -109,9 +109,9 @@ The following scripts are available inside [`https://github.com/SchwarzIT/onyx/t
 
 ---
 
-# Developing Components
+## Developing Components
 
-## Include Density
+### Include Density
 
 Density defines the amount of vertical white-space.
 
@@ -121,7 +121,7 @@ Components that support density, offer three density levels:
 - `default`: 2.5rem
 - `cozy`: 3rem
 
-### Usage
+#### Usage
 
 The density is set by the user for the whole app, part of the app or a single component using the following CSS classes:
 
@@ -148,7 +148,7 @@ This will set the density class on the component accordingly:
 <OnyxComponent class="onyx-density-cozy" />
 ```
 
-### Implementing
+#### Implementing
 
 All density levels must be implemented.
 They must be implemented only using CSS (_SASS_).
@@ -222,7 +222,7 @@ And set the density class on your component root(s) using the available composab
 </template>
 ```
 
-## Include CSS Layers
+### Include CSS Layers
 
 We make use of [Cascade Layers](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_layers) to simplify how different style sources cascade.
 By putting all our styles into layers they can also be easily overwritten by users.
