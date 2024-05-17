@@ -7,8 +7,8 @@ When contributing to onyx, please respect the [Schwarz IT Code of Conduct](https
 
 ### 1. Prerequisites / Technical setup
 
-- Use Node.js with version as defined in the [`.node-version`](.node-version) file. We recommend using [fnm](https://github.com/Schniz/fnm) for managing your node versions
-- Use pnpm with version as defined in the `packageManager` field of the [`package.json`](package.json)
+- Use Node.js with version as defined in the [`.node-version`](https://github.com/SchwarzIT/onyx/blob/main/.node-version) file. We recommend using [fnm](https://github.com/Schniz/fnm) for managing your node versions
+- Use pnpm with version as defined in the `packageManager` field of the [`package.json`](https://github.com/SchwarzIT/onyx/blob/main/package.json#L3)
 
 ### 2. Recommended IDE Setup
 
@@ -20,7 +20,7 @@ Pull Requests are very welcome!
 Please consider our [Technical Guidelines](https://github.com/SchwarzIT/onyx/wiki/Technical-Vision-&-Guidelines) when contributing to onyx.
 
 1. You will need to [create a fork](https://github.com/SchwarzIT/onyx/fork) to commit and push your changes to.
-2. When your changes affect the user, you need to [add a changeset](./.changeset/README.md).
+2. When your changes affect the user, you need to [add a changeset](https://github.com/SchwarzIT/onyx/blob/main/.changeset/README.md).
 3. Then [create a PR](https://github.com/SchwarzIT/onyx/compare) to merge your changes back into our repository.
 
 When your PR gets accepted, you can expect an alpha release immediately after it is merged. Production releases are planned to be published every 2 weeks after the release of 1.0.0.
@@ -62,7 +62,7 @@ The following scripts are available inside [`https://github.com/SchwarzIT/onyx/t
   ```sh
   pnpm run build:storybook
   ```
-- **Preview Storybook (prod mode)**  
+- **Preview Storybook (prod mode)**
   The Storybook build command needs to be run first.
   ```sh
   pnpm run preview
@@ -101,7 +101,7 @@ The following scripts are available inside [`https://github.com/SchwarzIT/onyx/t
   ```sh
   pnpm run dev
   ```
-- **Preview (prod mode)**  
+- **Preview (prod mode)**
   The build command needs to be run first.
   ```sh
   pnpm run preview
