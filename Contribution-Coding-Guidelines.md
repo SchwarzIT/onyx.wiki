@@ -1,6 +1,9 @@
 This document is directed at people that are developing **for** onyx.
 It gives tips and guidelines on what should or must be considered when working with onyx.
 
+https://github.com/SchwarzIT/onyx/blob/5557bafb8261d652c323af2761f6ff0bd02aa0a7/package.json#L3
+
+
 ## Contribution Guide
 
 When contributing to onyx, please respect the [Schwarz IT Code of Conduct](https://github.com/SchwarzIT/.github/blob/main/CODE_OF_CONDUCT.md) and our [technical vision/guidelines](https://github.com/SchwarzIT/onyx/wiki/Technical-Vision-&-Guidelines).
